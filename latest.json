@@ -1,11 +1,11 @@
 {
-  "version": "0.1.34",
-  "notes": "메모 수정 창에서도 줄 긋기가 실제 줄로 보이게",
-  "pub_date": "2026-11-28T12:15:16Z",
+  "version": "0.1.35",
+  "notes": "할 일 수정: 제목에서 Enter, 메모에서 ⌘Enter로 저장",
+  "pub_date": "2026-11-28T15:33:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQjRiRlVZV1lnQ3B6V3Z1T2xVYmw0MENlRk9aRlU3TU9sT2dkUWFidnFlaTkwTzFNcm96UnFzY0RDN3V3QjBReFNZSXZhaFFYQSt3YllMdTh1RTZXRXlWaDE0bUQ3WUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY4MTE2CWZpbGU6VG9kbyBCb2FyZC5hcHAudGFyLmd6CnRURUwzSmEvYmc0KzJTK2tNenlJbVVrc2pST2VIcS9Hcm9tc3E2VFg0aHlZckRxMDVuU0VCamcyNTVsZjlHNzBpVWhTakpVdlNRakFMVGsvRk9qSUF3PT0K",
-      "url": "https://github.com/rlagksruf16/todo-board-releases/releases/download/v0.1.34/Todo.Board.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQjRiRlVZV1lnQ3YrTHB1dUJWdkNYN1AyN1dtZnFhcHMxT1ptRUtxakRWUnljd1hnanFsbDJIZjZUYzhZaTFRUmV6ODRDSXVsTkoxU0ZKcCt4cXY1UjRuNlR0aCtIOWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODgwMDA4CWZpbGU6VG9kbyBCb2FyZC5hcHAudGFyLmd6CityZ1FnWVRjdkk3MmdnaFR3N2d0a0xVbUN3UnlPZzQrVktualRmT2ZBeEVaOW9CYzR3c3dIeE8vaVA5QnBPdFFlYWRBTlhFT250NVJTT0V6cFREZ0JnPT0K",
+      "url": "https://github.com/rlagksruf16/todo-board-releases/releases/download/v0.1.35/Todo.Board.app.tar.gz"
     }
   }
 }
