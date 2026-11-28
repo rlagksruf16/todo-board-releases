@@ -1,11 +1,11 @@
 {
-  "version": "0.1.32",
-  "notes": "실행 중에도 30분마다·창 활성화 시 새 버전 확인 후 팝업 안내",
-  "pub_date": "2026-11-15T13:21:20Z",
+  "version": "0.1.33",
+  "notes": "메모에서 ⌘⇧S로 줄 긋기",
+  "pub_date": "2026-11-28T12:04:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQjRiRlVZV1lnQ3ZSbGVZRmJreEViU3kxeFhxdk1qemsySjQ3NDNpNDNGZGhid1pVTjdudk9ReGVhNVNjQ0JZK2d5bGZ3OTQ5bGxGZzBHSjRwbUxGaWQxaitsQ0dqSVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzQ4ODgwCWZpbGU6VG9kbyBCb2FyZC5hcHAudGFyLmd6ClI3eXZqRHk2eWRhRmtIZUhoRzFxNy94YWUwL2FNUUtuYVR1eFEwNzZOdkdBV3FsNDFqV0dHUXpOaWdaS2p1My84WHpnTkxJbkZsb3k0QUxIM1gyc0JBPT0K",
-      "url": "https://github.com/rlagksruf16/todo-board-releases/releases/download/v0.1.32/Todo.Board.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQjRiRlVZV1lnQ3RpdXJqbEpLdzlXWndDd3VjRzYxbmtwNlliRko4K20vc3Blb1o0UGpoKy9GbktsS2ZWUlpGaktmK244U1FXM0ZUYStnYXl4bmszaTMrV1pZdjZ6aUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY3NDg4CWZpbGU6VG9kbyBCb2FyZC5hcHAudGFyLmd6CkdXS1V3TzZJdzE1WjQ2d1MyQ2F0WENXaHFzMFVtOVNVUXpreWFhMEQycEMzNWlZMFlxOXhCdDJwZGNRVkJpOXZqT0hiTzdVM1R4MEJOUWxkbHBjbERRPT0K",
+      "url": "https://github.com/rlagksruf16/todo-board-releases/releases/download/v0.1.33/Todo.Board.app.tar.gz"
     }
   }
 }
